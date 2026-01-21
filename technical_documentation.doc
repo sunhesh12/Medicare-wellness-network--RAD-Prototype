@@ -1,0 +1,105 @@
+<html xmlns:o='urn:schemas-microsoft-com:office:office' xmlns:w='urn:schemas-microsoft-com:office:word' xmlns='http://www.w3.org/TR/REC-html40'>
+<head><meta charset='utf-8'><title>Technical Documentation</title>
+<style>body { font-family: Calibri, Arial, sans-serif; line-height: 1.5; } pre { background: #f0f0f0; padding: 10px; border-radius: 4px; }</style>
+</head>
+<body>
+<h1>Medicare Wellness Network - Technical Documentation</h1>
+<h2>1. System Architecture</h2>
+<p>The Application is built using a modern Single Page Application (SPA) architecture.</p>
+<h3>Technology Stack</h3>
+<ul>
+<li><strong>Frontend Framework</strong>: React 18</li>
+<li><strong>Build Tool</strong>: Vite</li>
+<li><strong>Styling</strong>: Tailwind CSS</li>
+<li><strong>UI Components</strong>: Shadcn UI (Radix Primitives)</li>
+<li><strong>State Management</strong>: React Context (Auth), TanStack Query (Server State)</li>
+<li><strong>Animations</strong>: Framer Motion</li>
+<li><strong>Icons</strong>: Lucide React</li>
+</ul>
+<h2>2. Core Modules</h2>
+<h3>2.1 Authentication Module</h3>
+<ul>
+<li><strong>Path</strong>: <code>src/contexts/AuthContext.tsx</code></li>
+<li><strong>Logic</strong>: Handles user sessions using React Context.</li>
+<li><strong>Roles</strong>: Admin, Doctor, Staff, Patient.</li>
+<li><strong>Security</strong>: Mock implementation for prototype (accepts any password).</li>
+</ul>
+<h3>2.2 Appointment Module</h3>
+<ul>
+<li><strong>Path</strong>: <code>src/pages/AppointmentsPage.tsx</code></li>
+<li><strong>Features</strong>:
+<ul>
+<li>Generates available time slots dynamically.</li>
+<li>Prevents double booking (simulated).</li>
+<li>Filters appointments by status (Booked, Completed, Cancelled).</li>
+</ul>
+</li>
+</ul>
+<h3>2.3 Billing Module</h3>
+<ul>
+<li><strong>Path</strong>: <code>src/pages/BillingPage.tsx</code></li>
+<li><strong>Features</strong>:
+<ul>
+<li>Invoice generation and tracking.</li>
+<li>Automated tax and discount calculations.</li>
+<li>Package-based income reporting.</li>
+</ul>
+</li>
+</ul>
+<h2>3. Data Schema (TypeScript Interfaces)</h2>
+<p>The application uses strict TypeScript interfaces to define data models.</p>
+<h3>3.1 User & Roles</h3>
+<pre>
+<code>
+interface User {
+  id: string;
+  email: string;
+  name: string;
+  role: 'admin' | 'doctor' | 'staff' | 'patient';
+  branchId?: string;
+}
+</code>
+</pre>
+<h3>3.2 Appointment</h3>
+<pre>
+<code>
+interface Appointment {
+  id: string;
+  patientId: string;
+  doctorId: string;
+  serviceType: string;
+  appointmentDateTime: string;
+  status: 'booked' | 'completed' | 'cancelled';
+}
+</code>
+</pre>
+<h3>3.3 Bill</h3>
+<pre>
+<code>
+interface Bill {
+  id: string;
+  grossAmount: number;     // Pre-discount total
+  packageDiscountRate: number; // e.g., 0.10 for 10%
+  membershipDiscountRate: number; // e.g., 0.05 for Gold
+  taxAmount: number;       // 8% NHS Wellness Tax
+  finalAmount: number;     // Payable amount
+  paymentStatus: 'pending' | 'paid' | 'void' | 'refunded';
+}
+</code>
+</pre>
+<h2>4. Algorithms & Business Logic</h2>
+<h3>4.1 Billing Calculation</h3>
+<p>The system uses a tiered calculation engine to determine the final invoice amount.</p>
+<p><strong>Formula:</strong></p>
+<ol>
+<li><strong>Net Price</strong>: <code>Gross Amount - (Gross Amount * (Package Discount + Membership Discount))</code></li>
+<li><strong>Tax</strong>: <code>Net Price * 0.08</code> (Fixed 8% NHS Wellness Tax)</li>
+<li><strong>Final Total</strong>: <code>Net Price + Tax</code></li>
+</ol>
+<h3>4.2 Time Slot Generation</h3>
+<ul>
+<li><strong>Function</strong>: <code>generateTimeSlots</code> (in <code>src/data/mockData.ts</code>)</li>
+<li><strong>Logic</strong>: Creates 30-minute intervals from 08:00 to 17:30.</li>
+<li><strong>Availability</strong>: Randomly assigns <code>isAvailable</code> status (70% probability) for prototype demonstration.</li>
+</ul>
+</body></html>

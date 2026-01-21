@@ -1,0 +1,95 @@
+<html xmlns:o='urn:schemas-microsoft-com:office:office' xmlns:w='urn:schemas-microsoft-com:office:word' xmlns='http://www.w3.org/TR/REC-html40'>
+<head><meta charset='utf-8'><title>User Manual</title>
+<style>body { font-family: Calibri, Arial, sans-serif; line-height: 1.5; }</style>
+</head>
+<body>
+<h1>Medicare Wellness Network - User Manual</h1>
+<h2>Introduction</h2>
+<p>Welcome to the Medicare Wellness Network (MWN) Application. This system allows staff to manage patients and appointments, doctors to view records, and patients to track their wellness journey.</p>
+<hr>
+<h2>1. Staff Portal</h2>
+<p>The Staff Portal is designed for front-desk and administrative staff.</p>
+<h3>1.1 Login</h3>
+<ul>
+<li>Access the application URL.</li>
+<li>Enter your Staff credentials (Email: <code>staff@mwn.health</code>).</li>
+<li>Click "Sign In".</li>
+</ul>
+<h3>1.2 Dashboard</h3>
+<p>Upon logging in, you will see the <strong>Staff Dashboard</strong>.</p>
+<ul>
+<li><strong>Stats Overview</strong>: View total patients, today's appointments, and pending bills.</li>
+<li><strong>Quick Actions</strong>: Buttons to register new patients or book appointments.</li>
+</ul>
+<p><em>(Placeholder: Screenshot of Staff Dashboard)</em></p>
+<h3>1.3 Managing Patients</h3>
+<ul>
+<li>Navigate to the <strong>Patients</strong> tab.</li>
+<li><strong>Search</strong>: Use the search bar to find patients by name or ID.</li>
+<li><strong>Register Patient</strong>: Click "Add Patient" to register a new user. Fill in personal details and medical history.</li>
+<li><strong>View/Edit</strong>: Click on a patient's name to view their profile or edit details.</li>
+</ul>
+<h3>1.4 Managing Appointments</h3>
+<ul>
+<li>Navigate to the <strong>Appointments</strong> tab.</li>
+<li><strong>View Calendar</strong>: See upcoming appointments for all doctors.</li>
+<li><strong>Book Appointment</strong>:
+<ol>
+<li>Select a Patient.</li>
+<li>Choose a Department/Doctor.</li>
+<li>Select a Time Slot.</li>
+<li>Confirm booking.</li>
+</ol>
+</li>
+</ul>
+<p><em>(Placeholder: Screenshot of Appointment Booking)</em></p>
+<h3>1.5 Billing</h3>
+<ul>
+<li>Navigate to the <strong>Billing</strong> section.</li>
+<li>View pending and paid bills.</li>
+<li><strong>Generate Bill</strong>: Select an appointment or package to generate a bill.</li>
+<li><strong>Process Payment</strong>: Mark bills as paid after receiving payment.</li>
+</ul>
+<hr>
+<h2>2. Doctor Portal</h2>
+<p>The Doctor Portal allows medical professionals to manage their schedule and patient records.</p>
+<h3>2.1 Login</h3>
+<ul>
+<li>Login with Doctor credentials (Email: <code>doctor@mwn.health</code>).</li>
+</ul>
+<h3>2.2 Dashboard</h3>
+<ul>
+<li>View today's schedule and upcoming appointments.</li>
+</ul>
+<p><em>(Placeholder: Screenshot of Doctor Dashboard)</em></p>
+<h3>2.3 Patient Health Records</h3>
+<ul>
+<li>Navigate to <strong>Health Records</strong>.</li>
+<li>Search for a patient to view their history.</li>
+<li><strong>Add Note</strong>: Add consultation notes, diagnosis, or prescriptions.</li>
+<li><strong>Update Status</strong>: Mark appointments as 'Completed'.</li>
+</ul>
+<hr>
+<h2>3. Patient Portal</h2>
+<p>The Patient Portal empowers users to manage their own health wellness.</p>
+<h3>3.1 Login</h3>
+<ul>
+<li>Login with Patient credentials (e.g., <code>patient@example.com</code>).</li>
+</ul>
+<h3>3.2 Dashboard</h3>
+<ul>
+<li><strong>My Appointments</strong>: View upcoming and past appointments.</li>
+<li><strong>My Packages</strong>: View active wellness packages and session usage.</li>
+</ul>
+<p><em>(Placeholder: Screenshot of Patient Dashboard)</em></p>
+<h3>3.3 Booking Appointments</h3>
+<ul>
+<li>Patients can self-book slots based on doctor availability.</li>
+<li>Select "Book Appointment", choose a specialty, and pick a time.</li>
+</ul>
+<h3>3.4 Profile & Settings</h3>
+<ul>
+<li>Update personal information (address, phone number).</li>
+<li>View billing history.</li>
+</ul>
+</body></html>

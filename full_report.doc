@@ -1,0 +1,54 @@
+<html xmlns:o='urn:schemas-microsoft-com:office:office' xmlns:w='urn:schemas-microsoft-com:office:word' xmlns='http://www.w3.org/TR/REC-html40'>
+<head><meta charset='utf-8'><title>Project Report</title>
+<style>body { font-family: Calibri, Arial, sans-serif; line-height: 1.5; }</style>
+</head>
+<body>
+<h1>Project Report: Medicare Wellness Network (RAD Prototype)</h1>
+<p><strong>Date</strong>: January 21, 2026<br>
+<strong>Project</strong>: Medicare Wellness Network (MWN)<br>
+<strong>Type</strong>: Rapid Application Development (RAD) Prototype</p>
+<hr>
+<h2>1. Executive Summary</h2>
+<p>The <strong>Medicare Wellness Network (MWN)</strong> is a comprehensive wellness management system designed to streamline interactions between patients, medical staff, and doctors. Developed using a <strong>Rapid Application Development (RAD)</strong> approach, this prototype demonstrates the core functionalities of the system, including patient registration, appointment scheduling, billing management, and health record tracking.</p>
+<p>The system aims to improve operational efficiency for wellness centers while providing patients with a transparent and accessible platform for managing their health.</p>
+<h2>2. Project Scope</h2>
+<p>The project covers three primary user roles, each with a dedicated portal:</p>
+<ol>
+<li><strong>Staff Portal</strong>: Administrative hub for managing patient data, booking appointments, and handling billing.</li>
+<li><strong>Doctor Portal</strong>: Clinical interface for viewing daily schedules and updating patient health records.</li>
+<li><strong>Patient Portal</strong>: Personal health dashboard for booking appointments, viewing history, and managing wellness packages.</li>
+</ol>
+<h2>3. System Implementation</h2>
+<p>The system is built using modern web technologies to ensure performance, scalability, and a superior user experience.</p>
+<ul>
+<li><strong>Frontend</strong>: React 18 with TypeScript</li>
+<li><strong>Styling</strong>: Tailwind CSS for responsive design</li>
+<li><strong>State Management</strong>: React Context & TanStack Query</li>
+</ul>
+<p>For detailed technical specifications, please refer to the Technical Documentation.</p>
+<h2>4. Documentation</h2>
+<h3>4.1 User Manual</h3>
+<p>A comprehensive guide for all user roles is available in the User Manual. It covers:</p>
+<ul>
+<li>Login procedures</li>
+<li>Dashboard features</li>
+<li>Step-by-step guides for common tasks (e.g., booking appointments, generating bills)</li>
+</ul>
+<h3>4.2 Technical Documentation</h3>
+<p>For developers and system administrators, the Technical Documentation provides detailed insights into:</p>
+<ul>
+<li>System Architecture</li>
+<li>Database Schema & Data Models</li>
+<li>Core Algorithms (Billing, Slot Generation)</li>
+</ul>
+<h2>5. Visual Documentation</h2>
+<p>Below are placeholders for key system screens. <em>Note: Screenshots are to be inserted after final UI review.</em></p>
+<h3>5.1 Staff Dashboard</h3>
+<p><em>(Placeholder: Screenshot of Staff Dashboard showing stats and quick actions)</em></p>
+<h3>5.2 Billing Interface</h3>
+<p><em>(Placeholder: Screenshot of the Billing Page showing invoice generation)</em></p>
+<h3>5.3 Patient Health Records</h3>
+<p><em>(Placeholder: Screenshot of the Health Records page in the Doctor Portal)</em></p>
+<h2>6. Conclusion</h2>
+<p>The MWN RAD Prototype successfully demonstrates the feasibility and value of an integrated wellness management platform. By digitizing core processes, the system reduces administrative overhead and enhances the quality of care delivery. The modular architecture allows for easy future expansion, such as integrating real payment gateways or connecting with external laboratory systems.</p>
+</body></html>
